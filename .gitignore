@@ -1,0 +1,19 @@
+# Variáveis de ambiente (contém senhas!)
+.env
+
+# Dependências Node
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
